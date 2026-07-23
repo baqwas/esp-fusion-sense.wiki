@@ -9,6 +9,7 @@
 We extend our sincere thanks to the organizations and projects that provide the robust software infrastructure underlying our workflow:
 
 * **[JetBrains](https://www.jetbrains.com/):** For graciously providing free open-source licenses for **CLion**, serving as our primary, high-performance IDE for embedded C++ development.
+* **[PlatformIO](https://platformio.org/):** For their powerful ecosystem and exceptional CLion plugin, which streamlines cross-platform embedded toolchain management, library dependency resolution, and automated builds.
 * **[Canonical](https://canonical.com/):** For **Ubuntu**, which forms the reliable, secure, and stable operating system environment for both our desktop development workstations and our SOHO infrastructure nodes.
 * **[The Document Foundation](https://www.documentfoundation.org/):** For **LibreOffice (Writer & Impress)**, utilized extensively for crafting architectural documentation, technical schematics, and presentation materials.
 
