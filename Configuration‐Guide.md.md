@@ -1,3 +1,6 @@
+[🏠 Home](Home) > **🔐 Configuration Guide**
+---
+
 # 🔐 Configuration Management & Security Standards
 
 > **Protocol Overview:** `esp-fusion-sense` implements a **Zero-Leak Credential Standard**. Sensitive operating parameters are strictly decoupled from source code using structured TOML configuration profiles.
