@@ -23,7 +23,7 @@
 ### 🔒 Governance & License
 * 🛡️ **License:** [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html)
 * 🔐 **Secret Policy:** Zero-Leak Credential Standard
-* 🏢 **Publisher:** ParkCircus Products
+* 🏢 **Publisher:** ParkCircus Productions
 
 </td>
 <td align="right" style="border: none; width: 33%;">
