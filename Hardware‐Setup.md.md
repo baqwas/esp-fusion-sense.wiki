@@ -1,3 +1,6 @@
+[🏠 Home](Home) > **⚙️ Hardware Setup**
+---
+
 # ⚙️ Hardware Architecture & Pinout Specifications
 
 > **System Scope:** This document defines the hardware topology, signal routing, and power distribution parameters for the `esp-fusion-sense` embedded node architecture.
@@ -29,3 +32,6 @@ The hardware subsystem integrates high-precision environmental sensing with mill
 ## ⚡ 3. Power Distribution & Safety Protocols
 * **Current Draw Profile:** Peak transient current during Wi-Fi transmission bursts reaches ~350mA. Ensure external 3.3V rails can source adequate headroom.
 * **Grounding Integrity:** Maintain a unified star-ground topology between the sensor modules and the MCU chassis to prevent ground-loop voltage offsets on low-level analog or serial data lines.
+
+---
+⬅️ [Previous: Home](Home) | [Top of Page](#) | [Next: Configuration Guide ➡️](Configuration-Guide)
