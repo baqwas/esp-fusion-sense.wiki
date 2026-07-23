@@ -41,7 +41,7 @@
 
 <div align="center">
 
-**© 2026 ParkCircus Products. All Rights Reserved.**  
+**© 2026 ParkCircus Productions. All Rights Reserved.**  
 *Maintained with enterprise-grade SOHO infrastructure protocols under the GNU GPL v3.0 license.*  
 ⏱️ *Documentation automatically synchronized with the active `main` development branch.*
 
