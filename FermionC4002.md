@@ -1,6 +1,6 @@
 ---
 
-### 📡 Fermion C4002 mmWave Human Presence Sensor (SEN0691)
+### 📡 Fermion C4002 mmWave Human Presence Sensor
 
 ---
 
