@@ -1,3 +1,6 @@
+[🏠 Home](Home) > **🔄 CI/CD Pipeline**
+---
+
 # 🔄 CI-CD Pipeline (Automated Testing)
 
 > **What is this?** This page explains how our GitHub repository automatically tests our code every time we save changes, ensuring nothing is broken.
@@ -26,6 +29,9 @@ The instructions that tell GitHub how to do this are stored in your repository a
 ## ❓ Frequently Asked Questions
 
 * **Why do we need a dummy configuration?** 
-  Because our real `config.toml` file contains private passwords and is kept hidden (`.gitignore`), the automated tester creates a temporary copy using `config.toml.example` so the compiler doesn't crash looking for the file.
+  Because our real `config.toml` file contains private passwords and is kept hidden (`.gitignore`)[cite: 1], the automated tester creates a temporary copy using `config.toml.example` so the compiler doesn't crash looking for the file.
 * **How do I know if my build passed?** 
   You can check the status badge at the very top of the repository or click on the **Actions** tab on GitHub to see the history of all tests.
+
+---
+⬅️ [Previous: Configuration Guide](Configuration-Guide) | [Top of Page](#) | [Next: Acknowledgements ➡️](Acknowledgements)
