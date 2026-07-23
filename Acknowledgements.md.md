@@ -1,3 +1,6 @@
+[🏠 Home](Home) > **🙏 Acknowledgements**
+---
+
 # 🙏 Acknowledgements & Credits
 
 > **Gratitude Statement:** The development and success of `esp-fusion-sense` rely heavily on the generous contributions of open-source tool creators, hardware vendors, and a supportive academic community.
@@ -30,13 +33,4 @@ Advanced engineering is rarely a solo endeavor. We want to explicitly thank:
 * **Our Students:** For their active participation, real-world testing feedback, and continuous engagement that helps refine and improve these documentation assets.
 
 ---
-
-<div align="center">
-
-<sub style="color: #6c757d;">
-
-*Built with open-source passion and maintained under the GNU GPL v3.0 license.*
-
-</sub>
-
-</div>
+⬅️ [Previous: CI/CD Pipeline](CI-CD-Pipeline) | [Top of Page](#) | [Back to Home 🏠](Home)
