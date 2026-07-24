@@ -68,6 +68,12 @@ $$
 
 The internal firmware resolves humidity through a non-linear transfer function that normalizes moisture content against ambient temperature fluctuations to ensure high accuracy across diverse climates.
 
+* **What the Subscripted Values Represent**: The subscripted variable in the equation ($v_{x1\_u32rs}$) represents an intermediate 32-bit internal register value produced during the sensor firmware's multi-stage compensation math. It acts as an accumulated, partially-compensated moisture variable before it is finalized into the standard percentage output for relative humidity.
+
+* **How They Are Obtained**: Unlike factory calibration constants (DIG_H1 through DIG_H6) which are pre-programmed into the chip's ROM, this intermediate value is computed dynamically in real time by the sensor's internal calculation pipeline. It is derived by feeding the raw humidity ADC measurements and the fine temperature parameter ($t_{\text{fine}}$) through a non-linear transfer function that normalizes moisture content against ambient temperature fluctuations.
+
+* **Does the User Need to Know?**: No, the user does not need to calculate, track, or hardcode this intermediate variable. It is handled entirely under the hood by the sensor's internal firmware or standard driver libraries during the data read cycle.
+
 ---
 
 ## 📚 Literature References & Standards
