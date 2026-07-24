@@ -72,9 +72,9 @@
 
 ---
 
-# Pin Diagrams
+# 🗺️ Pin Diagrams
 
-## Firebeetle 2 ESP32-C6
+## 📍 Firebeetle 2 ESP32-C6
 
 <img width="320" height="240" alt="Firebeetle ESP32-C6 pin diagram2" src="https://github.com/user-attachments/assets/0799678a-d07b-48e3-89b8-ed1386bfb551" />
 
