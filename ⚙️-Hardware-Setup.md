@@ -76,13 +76,13 @@
 
 ## Firebeetle 2 ESP32-C6
 
-<img width="640" height="480" alt="Firebeetle ESP32-C6 pin diagram2" src="https://github.com/user-attachments/assets/0799678a-d07b-48e3-89b8-ed1386bfb551" />
+<img width="320" height="240" alt="Firebeetle ESP32-C6 pin diagram2" src="https://github.com/user-attachments/assets/0799678a-d07b-48e3-89b8-ed1386bfb551" />
 
 _Image courtesy_: (c) DF Robot
 
 ## Fermion ENS160 Smart Air Quality Sensor
 
 
-<img width="240" height="240" alt="SEN0515_3D_STP" src="https://github.com/user-attachments/assets/7939ab11-bd67-4b3d-a143-9441293ba256" />
+<img width="120" height="120" alt="SEN0515_3D_STP" src="https://github.com/user-attachments/assets/7939ab11-bd67-4b3d-a143-9441293ba256" />
 
 
