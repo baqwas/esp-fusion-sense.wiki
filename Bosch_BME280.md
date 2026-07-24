@@ -47,13 +47,15 @@ $$
 ---
 
 ## 🌊 2. Barometric Pressure Compensation Model ($P$)
-Absolute barometric pressure ($P$) is computed using high-precision pressure calibration registers (`DIG_P1` through `DIG_P9`) alongside the fine temperature parameter (`$t_{\text{fine}}$`). The calculation models pressure variation using a comprehensive double-precision compensation formula:
+Absolute barometric pressure ($P$) is computed using high-precision pressure calibration registers (`DIG_P1` through `DIG_P9`) alongside the fine temperature parameter ($t_{\text{fine}}$). The calculation models pressure variation using a comprehensive double-precision compensation formula:
 
 $$
 p = \frac{1048576 - \mathrm{adc\_P} - \left(\frac{t_{\text{fine}}}{4096}\right) \cdot 6250}{p_1} \cdot 2
 $$
 
 Where $p_1$ and subsequent terms adjust for offset, sensitivity, and pressure range nonlinearity. The resulting output is expressed in Pascals ($\text{Pa}$) or hectopascals ($\text{hPa}$).
+
+* **How does the user know?**: The user doesn't need to hardcode or manually look up these numbers. The host microcontroller automatically queries the sensor's non-volatile memory (NVM) registers during the startup/initialization routine to read the specific values burned into that individual chip at the factory.
 
 ---
 
