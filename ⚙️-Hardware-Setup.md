@@ -8,7 +8,7 @@
 | :--- | :--- | :--- | :--- |
 | **Microcontroller** | FireBeetle 2 ESP32-C6 / ESP32-S3 Core Board | `dfrobot_firebeetle2_esp32c6` / `s3` | 1 |
 | **Radar Sensor** | Fermion 24GHz mmWave Human Presence Sensor | DFRobot C4002 (SEN0691) | 1 |
-| **Air Quality Sensor** | Fermion Digital Air Quality Sensor (eCO2, TVOC, AQI) | DFRobot ENS160[cite: 1, 5] | 1 |
+| **Air Quality Sensor** | Fermion Digital Air Quality Sensor (eCO2, TVOC, AQI) | DFRobot ENS160 | 1 |
 | **Environmental Sensor** | Environmental Sensor (Temp, Humidity, Pressure) | DFRobot BME280 | 1 |
 | **Prototyping** | Solderless Breadboard (830 Tie-Points) | Generic Standard | 2 |
 | **Wiring & Cabling** | Premium Jumper Wires (Male-to-Male, Male-to-Female) | 20cm Assorted | 1 Set |
@@ -27,3 +27,24 @@
 ---
 
 ## 📐 Logical Diagram & Wiring Schematic
+
+```
+
+                              ┌──────────────────────────┐
+                              │   FireBeetle 2 ESP32     │
+                              │   (C6 / S3 Core Board)   │
+                              └────┬────────────┬────────┘
+                                   │ UART       │ I2C Bus
+                                   │ (Serial1)  │ (Wire)
+                ┌──────────────────┘            └──────────────────┐
+                ▼                                                  ▼
+  ┌─────────────────────────────┐                    ┌─────────────────────────────┐
+  │  Fermion C4002 mmWave Radar │                    │ ENS160 & BME280 Sensors     │
+  │  • TX -> GPIO 16 (RX)       │                    │ • SDA -> GPIO 6             │
+  │  • RX -> GPIO 17 (TX)       │                    │ • SCL -> GPIO 7             │
+  │  • VCC -> 5V / 3.3V         │                    │ • VCC -> 3.3V               │
+  │  • GND -> GND               │                    │ • GND -> GND                │
+  └─────────────────────────────┘                    └─────────────────────────────┘
+
+```
+
