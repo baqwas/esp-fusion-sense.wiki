@@ -55,5 +55,4 @@ To ensure long-term stability without manual recalibration, the sensor runs a ba
 
 $$R_{0}(t) = \min(R_s(t)) \quad \text{over sliding interval } \Delta t$$
 
----
 
