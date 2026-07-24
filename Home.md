@@ -47,14 +47,3 @@ The primary objective of **`esp-fusion-sense`** is to bridge the gap between raw
 | **Automated Actuation** | Built-in trigger logic for HVAC ventilation relays, PWM fan speed control, and security buzzers | [CI-CD-Pipeline](./CI-CD-Pipeline) |
 
 ---
-
-## 🔒 Governance & Compliance
-
-* **License:** GNU GPL v3.0
-* **Security Policy:** Zero-Leak Credential Standard (`secrets.h` and `config.toml` excluded via `.gitignore`)
-* **Publisher:** ParkCircus Productions
-
----
-
-> © 2026 ParkCircus Productions. All Rights Reserved.  
-> *Maintained with enterprise-grade SOHO infrastructure protocols under the GNU GPL v3.0 license. Documentation automatically synchronized with the active `main` development branch.*
