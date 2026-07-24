@@ -80,4 +80,8 @@
 
 _Image courtesy_: (c) DF Robot
 
+## Fermion ENS160 Smart Air Quality Sensor
+
+<img width="2547" height="3296" alt="SEN0515_3D_STP" src="https://github.com/user-attachments/assets/49e7c2c8-a23b-42c2-95f1-ca76ecd58b63" />
+
 
