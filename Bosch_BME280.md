@@ -16,8 +16,10 @@ $$
 
 Where `$t\_{\text{fine}}$` represents the intermediate fine-resolution temperature variable calculated via:
 
+Where `$t_{\text{fine}}$` represents the intermediate fine-resolution temperature variable calculated via:
+
 $$
-t\_{\text{fine}} = [(\text{adc\_T} - \text{DIG\_T1}) \cdot \text{DIG\_T2}] + \left[\left(\frac{\text{adc\_T}}{16384} - \frac{\text{DIG\_T1}}{1024}\right)^2 \cdot \text{DIG\_T3}\right]
+t_{\text{fine}} = [(\mathrm{adc\_T} - \mathrm{DIG\_T1}) \cdot \mathrm{DIG\_T2}] + \left[\left(\frac{\mathrm{adc\_T}}{16384} - \frac{\mathrm{DIG\_T1}}{1024}\right)^2 \cdot \mathrm{DIG\_T3}\right]
 $$
 
 ---
