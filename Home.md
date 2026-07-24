@@ -31,7 +31,7 @@ The primary objective of **`esp-fusion-sense`** is to bridge the gap between raw
 | Feature Category | Description | Reference Link |
 | :--- | :--- | :--- |
 | **Radar Presence Detection** | 24GHz mmWave radar tracking (Vacant, Stationary/Breathing, Active Motion) | [Hardware-Setup](./Hardware-Setup) |
-| **Air Quality Monitoring** | Real-time tracking of eCO2, TVOC, and EPA AQI ratings via ENS160 sensors | [Configuration-Guide](./Configuration-Guide) |
+| **Air Quality Monitoring** | Real-time tracking of eCO2, TVOC, and EPA AQI ratings via [ENS160](https://github.com/baqwas/esp-fusion-sense/wiki/ENS160) sensors | [Configuration-Guide](./Configuration-Guide) |
 | **Environmental Sensing** | Ambient temperature, relative humidity, and barometric pressure via [BME280](https://github.com/baqwas/esp-fusion-sense/wiki/Bosch_BME280) | [Hardware-Setup](./Hardware-Setup) |
 | **Automated Actuation** | Built-in trigger logic for HVAC ventilation relays, PWM fan speed control, and security buzzers | [CI-CD-Pipeline](./CI-CD-Pipeline) |
 
