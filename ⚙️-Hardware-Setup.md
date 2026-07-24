@@ -77,6 +77,7 @@
 ## Firebeetle 2 ESP32-C6
 
 <img width="1033" height="881" alt="Firebeetle ESP32-C6 pin diagram2" src="https://github.com/user-attachments/assets/0799678a-d07b-48e3-89b8-ed1386bfb551" />
-_Image courtesy_: DF Robot
+
+_Image courtesy_: (c) DF Robot
 
 
