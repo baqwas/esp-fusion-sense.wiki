@@ -82,7 +82,17 @@ _Image courtesy_: (c) DF Robot
 
 ## Fermion ENS160 Smart Air Quality Sensor
 
-
 <img width="120" height="120" alt="SEN0515_3D_STP" src="https://github.com/user-attachments/assets/7939ab11-bd67-4b3d-a143-9441293ba256" />
 
+| Pin Number | Pin Label | Description |
+| -- | -- | -- |
+| 1 | 3V3 | Power Supply Positive (+3.3V) |
+| 2 | GND | Ground Reference |
+| 3 | SCL | I2C Clock Line |
+| 4 | SDA | I2C Data Line |
+| 5 | SCK | SPI Serial Clock (Alternative Mode) |
+| 6 | SDI | SPI Serial Data Input |
+| 7 | SDO | SPI Serial Data Output |
+| 8 | CS | SPI Chip Select |
+| 9 | INT | Interrupt Output Pin (Active Low) |
 
