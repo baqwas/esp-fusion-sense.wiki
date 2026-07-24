@@ -14,7 +14,7 @@ $$
 T = \frac{t\_{\text{fine}}}{5120}
 $$
 
-Where `$t_{\text{fine}}$` represents the intermediate fine-resolution temperature variable calculated via:
+Where `$\text{t}_{\text{fine}}$` represents the intermediate fine-resolution temperature variable calculated via:
 
 In the Bosch BME280 compensation algorithm, the value 5120 is a fixed scaling and conversion factor defined directly in the manufacturer's official datasheet specification.Here is how it functions technically:Resolution Scaling: The intermediate variable $t_{\text{fine}}$ represents a high-resolution, internal fine temperature value scaled by a factor of $512$ relative to the output unit.Unit Conversion to Celsius: The final temperature output $T$ is expected in degrees Celsius ($\text{°C}$) with a resolution of hundredths of a degree (where an integer value like 5125 represents 51.25 °C).The Math: Dividing $t_{\text{fine}}$ by 5120 scales down the internal high-precision integer representation into the final floating-point temperature value:
 
