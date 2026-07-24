@@ -55,4 +55,20 @@ To ensure long-term stability without manual recalibration, the sensor runs a ba
 
 $$R_{0}(t) = \min(R_s(t)) \quad \text{over sliding interval } \Delta t$$
 
+---
+
+## 📚 References & Standards
+
+---
+
+### 📖 Official Technical Documentation & White Papers
+* **ScioSense Datasheet:** *ENS160 Digital Metal Oxide Multi-Gas Sensor Datasheet (Revision 1.3)*. ScioSense BV. Provides core specifications on hotplate control, multi-element MOX architecture, and register mappings.
+* **ScioSense Technical Article:** *Measure VOCs to Maintain High Indoor Air Quality*. Details the comparative operational limits of NDIR $\text{eCO}_2$
+* **ScioSense White Paper:** *Intelligent Air Quality Beyond CO2 for Indoor Air Quality*. Discusses baseline tracking algorithms and multi-gas response models for volatile organic compounds.
+
+---
+
+### 🏛️ Industry Standards & Regulatory Frameworks
+* **UBA Guidelines:** *German Environmental Agency (Umweltbundesamt) Indoor Air Quality Index*. Defines the 5-step health classification thresholds for TVOC and indoor air purity.
+* **ISO Standard:** *ISO 16000-29: Indoor air — Part 29: Test methods for volatile organic compound (VOC) detectors*. Establishes reference mixtures, test conditions, and performance evaluation metrics for semiconductor gas sensors.
 
