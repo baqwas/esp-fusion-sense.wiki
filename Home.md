@@ -8,17 +8,6 @@ Welcome to the official documentation and knowledge base for **`esp-fusion-sense
 
 ---
 
-## 🧭 Navigation & Quick Links
-
-* 🏠 **Home:** [Home Page](./Home)
-* ⚙️ **Hardware:** [Hardware-Setup](./Hardware-Setup)
-* 🔒 **Configuration:** [Configuration-Guide](./Configuration-Guide)
-* 🔄 **CI/CD:** [CI-CD-Pipeline](./CI-CD-Pipeline)
-* 🙏 **Acknowledgements:** [Acknowledgements](./Acknowledgements)
-* 🐙 **Repository:** [GitHub Project](https://github.com/baqwas/esp-fusion-sense) | [Issue Tracker](https://github.com/baqwas/esp-fusion-sense/issues)
-
----
-
 ## 🎯 Project Objectives
 
 The primary objective of **`esp-fusion-sense`** is to bridge the gap between raw hardware telemetry and intelligent, responsive automation. By combining high-precision environmental monitors with mmWave presence detection on ESP32 microcontrollers, this framework aims to:
