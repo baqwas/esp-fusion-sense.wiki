@@ -48,3 +48,28 @@
 
 ```
 
+---
+
+---
+
+## 🗺️ Printed Circuit Board (PCB) Layout & Pin Mapping
+
+| Peripheral / Bus | Microcontroller Pin | Sensor Pin | Description |
+| :--- | :--- | :--- | :--- |
+| **UART Bus (Radar)** | GPIO 16 (RX) | TX | Sensor telemetry data transmission |
+| **UART Bus (Radar)** | GPIO 17 (TX) | RX | Microcontroller command transmission |
+| **I2C Bus (Sensors)** | GPIO 6 (SDA) | SDA | Shared data line for ENS160 & BME280 |
+| **I2C Bus (Sensors)** | GPIO 7 (SCL) | SCL | Shared clock line for ENS160 & BME280 |
+| **Power Rails** | 3.3V / 5V | VCC | Regulated system power distribution |
+| **Ground Rail** | GND | GND | Common system reference ground |
+
+---
+
+## ⚡ Key Test Probes & Diagnostic Points
+
+* **TP1 (3.3V / 5V Rail):** Measure voltage drop across power rails using a DMM to ensure stable sensor performance under active load.
+* **TP2 (I2C SDA/SCL - GPIO 6 & 7):** Attach oscilloscope or logic analyzer probes to check bus clock integrity and rule out signal contention.
+* **TP3 (UART RX/TX - GPIO 16 & 17):** Monitor raw serial data packets streaming between the C4002 mmWave radar and the ESP32 core.
+* **TP4 (EN / RST Pin):** Test manual hardware reset response during firmware flashing sequences.
+
+---
