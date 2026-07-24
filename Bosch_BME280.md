@@ -37,7 +37,7 @@ Where $p_1$ and subsequent terms adjust for offset, sensitivity, and pressure ra
 Relative humidity ($RH$) is determined using raw ADC humidity values combined with calibration coefficients (`DIG_H1` through `DIG_H6`) and temperature compensation factors:
 
 $$
-RH = v\_{\text{x1\_u32rs}}
+\text{RH} = v_{\text{x1\_u32rs}}
 $$
 
 The internal firmware resolves humidity through a non-linear transfer function that normalizes moisture content against ambient temperature fluctuations to ensure high accuracy across diverse climates.
