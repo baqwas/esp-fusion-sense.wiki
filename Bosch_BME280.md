@@ -34,7 +34,7 @@ $$
 
 #### adc (Analog-to-Digital Converter Output / Raw Measurements)
 
-* **What it represents**: `$\text{adc}_T$`, `$\text{adc}_P$`, and `$\text{adc}_h$` represent the raw, uncompensated digital values directly measured by the sensor's internal analog-to-digital converters for temperature, pressure, and humidity.
+* **What it represents**: $\text{adc}_T$, $\text{adc}_P$, and $\text{adc}_h$, represent the raw, uncompensated digital values directly measured by the sensor's internal analog-to-digital converters for temperature, pressure, and humidity.
 
 * **How it is obtained**: These values are read dynamically in real-time by querying the BME280's data output registers over an I²C or SPI communication bus after a measurement cycle completes.
 
@@ -42,7 +42,7 @@ $$
 
 * **What it represents**: Parameters like `$\text{DIG}_T1$`, `$\text{DIG}_T2$`, and `$\text{DIG}_T3$` are factory-calibrated compensation coefficients specific to each individual silicon chip. Because physical semiconductor elements vary slightly during manufacturing, these constants are used mathematically to tune out manufacturing imperfections and drift.
 
-    How it is obtained: These values are permanently burned into the sensor's non-volatile memory (NVM/ROM) during factory production. They are retrieved by the host microcontroller just once during the initialization or startup routine by reading the device's calibration memory registers (starting around address `0x88`).
+* **How it is obtained**: These values are permanently burned into the sensor's non-volatile memory (NVM/ROM) during factory production. They are retrieved by the host microcontroller just once during the initialization or startup routine by reading the device's calibration memory registers (starting around address `0x88`).
 
 ---
 
