@@ -17,7 +17,7 @@
 #### 🔒 Governance & Compliance
 * **License:** [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0.html)[cite: 1]
 * **Security Policy:** Zero-Leak Credential Standard (`secrets.h` and `config.toml` excluded via `.gitignore`[cite: 1])
-* **Publisher:** ParkCircus Productionss
+* **Publisher:** ParkCircus Productions
 
 ---
 
