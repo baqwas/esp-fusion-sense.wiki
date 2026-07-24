@@ -50,8 +50,6 @@
 
 ---
 
----
-
 ## 🗺️ Printed Circuit Board (PCB) Layout & Pin Mapping
 
 | Peripheral / Bus | Microcontroller Pin | Sensor Pin | Description |
@@ -73,3 +71,12 @@
 * **TP4 (EN / RST Pin):** Test manual hardware reset response during firmware flashing sequences.
 
 ---
+
+# Pin Diagrams
+
+## Firebeetle 2 ESP32-C6
+
+<img width="1033" height="881" alt="Firebeetle ESP32-C6 pin diagram2" src="https://github.com/user-attachments/assets/0799678a-d07b-48e3-89b8-ed1386bfb551" />
+_Image courtesy_: DF Robot
+
+
