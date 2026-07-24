@@ -10,12 +10,14 @@ The **Bosch BME280** is an integrated environmental sensor designed specifically
 ## 🌡️ 1. Temperature Compensation Model ($T$)
 Temperature measurement serves as the baseline for compensating pressure and humidity readings. The BME280 internal compensation calculation uses a split-second-order polynomial derived from factory calibration parameters (`DIG_T1` through `DIG_T3`):
 
-$$T = \frac{t_{\text{fine}}}{5120}$$
+$$
+T = \frac{t\_{\text{fine}}}{5120}
+$$
 
-Where `$t_{\text{fine}}$` represents the intermediate fine-resolution temperature variable calculated via:
+Where `$t\_{\text{fine}}$` represents the intermediate fine-resolution temperature variable calculated via:
 
 $$
-t_{\text{fine}} = [(\text{adc\_T} - \text{DIG\_T1}) \cdot \text{DIG\_T2}] + \left[\left(\frac{\text{adc\_T}}{16384} - \frac{\text{DIG\_T1}}{1024}\right)^2 \cdot \text{DIG\_T3}\right]
+t\_{\text{fine}} = [(\text{adc\_T} - \text{DIG\_T1}) \cdot \text{DIG\_T2}] + \left[\left(\frac{\text{adc\_T}}{16384} - \frac{\text{DIG\_T1}}{1024}\right)^2 \cdot \text{DIG\_T3}\right]
 $$
 
 ---
