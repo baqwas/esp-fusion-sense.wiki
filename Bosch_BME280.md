@@ -30,6 +30,18 @@ $$
 t_{\text{fine}} = [(\mathrm{adc\_T} - \mathrm{DIG\_T1}) \cdot \mathrm{DIG\_T2}] + \left[\left(\frac{\mathrm{adc\_T}}{16384} - \frac{\mathrm{DIG\_T1}}{1024}\right)^2 \cdot \mathrm{DIG\_T3}\right]
 $$
 
+adc (Analog-to-Digital Converter Output / Raw Measurements)
+
+    What it represents: adc_T, adc_P, and adc_h represent the raw, uncompensated digital values directly measured by the sensor's internal analog-to-digital converters for temperature, pressure, and humidity.
+
+    How it is obtained: These values are read dynamically in real-time by querying the BME280's data output registers over an I²C or SPI communication bus after a measurement cycle completes.
+
+2. DIG (Trim / Calibration Parameters)
+
+    What it represents: Parameters like DIG_T1, DIG_T2, and DIG_T3 are factory-calibrated compensation coefficients specific to each individual silicon chip. Because physical semiconductor elements vary slightly during manufacturing, these constants are used mathematically to tune out manufacturing imperfections and drift.
+
+    How it is obtained: These values are permanently burned into the sensor's non-volatile memory (NVM/ROM) during factory production. They are retrieved by the host microcontroller just once during the initialization or startup routine by reading the device's calibration memory registers (starting around address 0x88).
+
 ---
 
 ## 🌊 2. Barometric Pressure Compensation Model ($P$)
