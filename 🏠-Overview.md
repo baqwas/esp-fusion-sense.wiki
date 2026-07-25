@@ -10,10 +10,10 @@ Instead of throwing all the code at the processor at once, we will build the exe
 
 Use the sidebar on the right to navigate to the specific phase you are currently working on.
 
-### 🎯 [Setup](https://github.com/baqwas/esp-fusion-sense/wiki/%E2%9A%99%EF%B8%8F-Hardware-Setup)
+### 🎯 [Setup](Hardware-Setup)
 
 Step through these pages to prepare your platform for the tutorials. There are some supplementary pages that dive deeper into the characteristics of the key sensors. These pages are not part of the tutorials.
 
-### 🎯 Tests
+### 💻 [Tests](Self-Paced-Exercises)
 
 Starting with the classic sanity check, these tests ramp up the learning by checking the microcontroller features and then branching into the individual sensors before the final set of integrated tests.
