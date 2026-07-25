@@ -67,8 +67,6 @@ fuser -k /dev/ttyACM5
 
 **N.B.** your environment may require a value other than `/dev/ttyACM5` as the port connected to the desktop/notebook.
 
-```
-
 * **❌ Visual Feedback Note:**
 
 Pin 15 (`LED_BUILTIN`) drives the display backlight circuit on specific board revisions rather than a standalone status LED. Rely on the serial output confirmation above to verify successful code execution.
