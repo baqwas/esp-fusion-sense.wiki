@@ -37,7 +37,7 @@ The primary objective of **`esp-fusion-sense`** is to bridge the gap between raw
 
 ---
 
-## 💻 [Self-Paced Exercises](Self-Paced Exercises)
+## 💻 [Self-Paced Exercises](Self Paced Exercises)
 
 A short collection of exercises to examine the individual components as well as some selected exercises on the integrated environment. The focus with these exercises is to encourage you to develop better applications that are customized to your needs.
 
