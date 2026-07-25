@@ -1,6 +1,6 @@
 ### 📚 Navigation
 
-* [[🏠 Home|Overview]]
+* [[🏠 Home|Home]]
 * **🏛️ Architecture & Setup**
   * [[⚙️ Hardware-Setup|Hardware Setup]]
   * [[🔐 Configuration-Guide|Configuration]]
