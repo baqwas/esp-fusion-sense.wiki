@@ -36,3 +36,9 @@ The primary objective of **`esp-fusion-sense`** is to bridge the gap between raw
 | **Automated Actuation** | Built-in trigger logic for HVAC ventilation relays, PWM fan speed control, and security buzzers | [CI-CD-Pipeline](./CI-CD-Pipeline) |
 
 ---
+
+## 💻 Self-Paced Exercises
+
+A short collection of exercises to examine the individual components as well as some selected exercises on the integrated environment. The focus with these exercises is to encourage you to develop better applications that are customized to your needs.
+
+
