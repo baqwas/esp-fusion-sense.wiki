@@ -10,7 +10,7 @@ Instead of throwing all the code at the processor at once, we will build this sy
 
 Use the sidebar on the right to navigate to the specific phase you are currently working on.
 
-### 🎯 Setup
+### 🎯 [Setup](https://github.com/baqwas/esp-fusion-sense/wiki/%E2%9A%99%EF%B8%8F-Hardware-Setup)
 
 Step through these pages to prepare your platform for the tutorials. There are some supplementary pages that dive deeper into the characteristics of the key sensors. These pages are not part of the tutorials.
 
