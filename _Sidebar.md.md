@@ -1,10 +1,10 @@
 ### 📚 Navigation
 
-* [[Home|🏠 Overview]]
+* [[🏠 Home|Overview]]
 * **🏛️ Architecture & Setup**
-  * [[Hardware-Setup|⚙️ Hardware Setup]]
-  * [[Configuration-Guide|🔐 Configuration]]
-  * [[CI-CD-Pipeline|🔄 CI/CD Pipelines]]
-* [[Tests|▶️ Self-Paced Exercises]]
+  * [[⚙️ Hardware-Setup|Hardware Setup]]
+  * [[🔐 Configuration-Guide|Configuration]]
+  * [[🔄 CI-CD-Pipeline|CI/CD Pipelines]]
+* [[▶️ Tests|Self Paced Exercises]]
 * **⚖️ Governance**
-  * [[Acknowledgements|🙏 Acknowledgements]]
+  * [[🙏 Acknowledgements|Acknowledgements]]
