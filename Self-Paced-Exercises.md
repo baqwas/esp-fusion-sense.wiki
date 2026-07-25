@@ -4,4 +4,4 @@ Welcome to the centralized testing and hardware validation portal for your embed
 
 ## 📋 Available Test Modules
 
-* **[Blink Test](blink_test): A high-reliability embedded diagnostic suite that orchestrates synchronous GPIO state transitions and asynchronous telemetry streaming over the native USB-CDC UART interface to validate system clock stability, execution pacing, and physical bus integrity
+* **[Blink Test](blink_test)**: A high-reliability embedded diagnostic suite that orchestrates synchronous GPIO state transitions and asynchronous telemetry streaming over the native USB-CDC UART interface to validate system clock stability, execution pacing, and physical bus integrity
