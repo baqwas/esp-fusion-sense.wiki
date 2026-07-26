@@ -13,3 +13,12 @@ Welcome to the centralized testing and hardware validation portal for your embed
 * **[Synchronization & Software Timer Test](freertos_sync_timer_test)**: This test evaluates thread-safe resource protection using mutual exclusion locks and periodic background execution via software timer callbacks, validating scheduling determinism and task concurrency without external peripheral dependencies.
 
 * **[Event Notification Test](freertos_event_notification_test)**: A test that evaluates bitmask-based event synchronization and lightweight direct task signaling, validating multi-condition task coordination and low-overhead inter-task communication without external peripheral dependencies.
+
+* **[Mu]()**: These tests validate concurrent radio stack stability, heap health, and initialization behavior across Wi-Fi 6, Bluetooth Low Energy (NimBLE), and IEEE 802.15.4 interfaces.:
+
+* **🌐 Active Multi-Stack Validation**: Simultaneously initializes Wi-Fi station interfaces, custom hostname broadcast beacons, and NimBLE advertisement structures to ensure stable wireless coexistence.
+
+* **📊 Real-Time Telemetry & Diagnostics**: Outputs live diagnostic checkpoints, hardware MAC configurations, and heap consumption metrics directly to the serial console to track memory health and prevent stack degradation.
+
+* **🛠️ Modular Customization**: Provides clear guidelines on modifying device identification parameters, integrating localized Access Point credentials, and building/flashing firmware via PlatformIO workflows.
+
