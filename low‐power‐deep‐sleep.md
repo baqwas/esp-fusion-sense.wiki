@@ -1,4 +1,4 @@
-# Low-Power Deep Sleep & Wake-Up Reliability (ESP32-C6)
+# Low-Power Deep Sleep & Wake-Up Reliability
 
 ## 🌐 Overview
 
