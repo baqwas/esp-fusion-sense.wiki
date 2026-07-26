@@ -8,4 +8,4 @@ Welcome to the centralized testing and hardware validation portal for your embed
 
 * **[FreeRTOS Unified Diagnostic Test](freertos_unified_test)**: An embedded diagnostic suite that orchestrates multi-task scheduling, core multiplexing, and dynamic heap allocation/release cycles alongside asynchronous telemetry streaming over the native USB-CDC UART interface to validate real-time kernel stability, memory leak resilience, and system execution pacing.
 
-* **[Queue Synchronization Test](freertos_queue_sync_test)**: A test suite that orchestrates thread-safe inter-task communication using FreeRTOS queues, evaluating deterministic message pacing, blocking timeouts, and payload data integrity across concurrent tasks without external peripheral dependencies.
+* **[Queue Synchronization Test](freertos_unified_test)**: A test suite that orchestrates thread-safe inter-task communication using FreeRTOS queues, evaluating deterministic message pacing, blocking timeouts, and payload data integrity across concurrent tasks without external peripheral dependencies.
