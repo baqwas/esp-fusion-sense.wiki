@@ -28,3 +28,6 @@ Welcome to the centralized testing and hardware validation portal for your embed
     * **💾 RTC Memory Persistence**: Utilizes persistent attributes (RTC_DATA_ATTR) to preserve boot counts, timestamps, and payload variables across multiple wake cycles without data loss.
 
     * **🔄 Multi-Source Wake Management**: Tests concurrent wake triggers—including RTC timer expiration and external RTC GPIO interrupts—to prevent system hangs and missed events.  
+
+* **[Peripheral Bus & DMA Integrity](peripheral-bus-stability)**:
+
