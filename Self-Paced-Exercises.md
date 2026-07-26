@@ -29,5 +29,12 @@ Welcome to the centralized testing and hardware validation portal for your embed
 
     * **🔄 Multi-Source Wake Management**: Tests concurrent wake triggers—including RTC timer expiration and external RTC GPIO interrupts—to prevent system hangs and missed events.  
 
-* **[Peripheral Bus & DMA Integrity](peripheral-bus-stability)**:
+* **[Peripheral Bus & DMA Integrity](peripheral‐bus‐stability)**: This test validates physical layer communication resilience, autonomous bus lockup recovery, timeout handling, and long-duration high-frequency polling integrity under maximum CPU clock speeds.
+Key Highlights
+
+    * **🔄 Autonomous Bus Recovery**: Intentionally detects I2C/SPI physical layer faults, triggers hardware recovery routines (including clock pulsing to release stuck slave lines), and restores high-speed communication without manual power cycles.
+
+    * **📈 High-Frequency Polling & Telemetry**: Executes continuous sampling loops under peak CPU performance while monitoring cumulative poll counts, error frequencies, and heap memory stability.
+
+    * **🛠️ Modular Customization**: Provides clear guidelines on re-mapping SDA/SCL pins, adjusting device addresses, and tuning transaction timeout thresholds via PlatformIO workflows.
 
