@@ -1,4 +1,4 @@
-# Wiki: Multi-Protocol Coexistence & Wireless Stress Testing (ESP32-C6)
+# Multi-Protocol Coexistence & Wireless Stress Testing
 
 ## 🌐 Overview
 
