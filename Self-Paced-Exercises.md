@@ -10,4 +10,4 @@ Welcome to the centralized testing and hardware validation portal for your embed
 
 * **[Queue Synchronization Test](freertos_unified_test)**: A test suite that orchestrates thread-safe inter-task communication using FreeRTOS queues, evaluating deterministic message pacing, blocking timeouts, and payload data integrity across concurrent tasks without external peripheral dependencies.
 
-* **[Synchronization & Software Timer Test](freertos_sync_timer_test)**:
+* **[Synchronization & Software Timer Test](freertos_sync_timer_test)**: This test evaluates thread-safe resource protection using mutual exclusion locks and periodic background execution via software timer callbacks, validating scheduling determinism and task concurrency without external peripheral dependencies.
