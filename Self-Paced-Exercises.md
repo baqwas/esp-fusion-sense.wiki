@@ -38,7 +38,7 @@ Key Highlights
 
     * **🛠️ Modular Customization**: Provides clear guidelines on re-mapping SDA/SCL pins, adjusting device addresses, and tuning transaction timeout thresholds via PlatformIO workflows.
 
-* **[Watchdog Timers & Exception Recovery](watchdog-timers)**: This test validates system resilience against unexpected faults, including Task Watchdog Timer (TWDT) exception recovery during blocking delays and Brownout Detector (BOD) monitoring for low-voltage power dips:
+* **[Watchdog Timers & Exception Recovery](watchdog‐timers)**: This test validates system resilience against unexpected faults, including Task Watchdog Timer (TWDT) exception recovery during blocking delays and Brownout Detector (BOD) monitoring for low-voltage power dips:
 
     * **Key Highlights⚠️ Task Watchdog Verification**: Deliberately introduces task starvation to confirm that the Task Watchdog Timer triggers a clean panic dump and automated reboot without compromising critical routines.
 
