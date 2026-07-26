@@ -1,4 +1,4 @@
-# Watchdog Timers & Exception Recovery (ESP32-C6)
+# Watchdog Timers & Exception Recovery
 
 ## 🌐 Overview
 
