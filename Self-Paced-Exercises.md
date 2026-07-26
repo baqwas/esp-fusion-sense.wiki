@@ -12,4 +12,4 @@ Welcome to the centralized testing and hardware validation portal for your embed
 
 * **[Synchronization & Software Timer Test](freertos_sync_timer_test)**: This test evaluates thread-safe resource protection using mutual exclusion locks and periodic background execution via software timer callbacks, validating scheduling determinism and task concurrency without external peripheral dependencies.
 
-* **[Event Notification Test](freertos_event_notification_test)**:
+* **[Event Notification Test](freertos_event_notification_test)**: A test that evaluates bitmask-based event synchronization and lightweight direct task signaling, validating multi-condition task coordination and low-overhead inter-task communication without external peripheral dependencies.
