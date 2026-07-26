@@ -6,8 +6,10 @@ Welcome to the centralized testing and hardware validation portal for your embed
 
 * **[Blink Diagnostic Test](blink_test)**: A high-reliability embedded diagnostic suite that orchestrates synchronous GPIO state transitions and asynchronous telemetry streaming over the native USB-CDC UART interface to validate system clock stability, execution pacing, and physical bus integrity.
 
-* **[FreeRTOS Unified Diagnostic Test](freertos_unified_test)**: An embedded diagnostic suite that orchestrates multi-task scheduling, core multiplexing, and dynamic heap allocation/release cycles alongside asynchronous telemetry streaming over the native USB-CDC UART interface to validate real-time kernel stability, memory leak resilience, and system execution pacing.
+* **[Unified Diagnostic Test](freertos_unified_test)**: An embedded diagnostic suite that orchestrates multi-task scheduling, core multiplexing, and dynamic heap allocation/release cycles alongside asynchronous telemetry streaming over the native USB-CDC UART interface to validate real-time kernel stability, memory leak resilience, and system execution pacing.
 
 * **[Queue Synchronization Test](freertos_unified_test)**: A test suite that orchestrates thread-safe inter-task communication using FreeRTOS queues, evaluating deterministic message pacing, blocking timeouts, and payload data integrity across concurrent tasks without external peripheral dependencies.
 
 * **[Synchronization & Software Timer Test](freertos_sync_timer_test)**: This test evaluates thread-safe resource protection using mutual exclusion locks and periodic background execution via software timer callbacks, validating scheduling determinism and task concurrency without external peripheral dependencies.
+
+* **[Event Notification Test](freertos_event_notification_test)**:
