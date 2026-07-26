@@ -1,4 +1,4 @@
-# 🌐 FreeRTOS Mutex Synchronization & Software Timer Test
+# 🌐 Synchronization & Software Timer Test
 
 ---
 
