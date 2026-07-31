@@ -46,8 +46,6 @@ Key Highlights
 
     * **🛠️ Configurable Thresholds**: Provides clear configuration parameters for adjusting TWDT timeout intervals and managing background task exception handling via PlatformIO workflows.
 
-### 📋 Abstract: I2C Diagnostics & Discovery Suite
-
 * **[I2C Diagnostics & Discovery Suite](I2C_diagnostics_discovery)**: These tests provide comprehensive firmware utilities designed to validate, troubleshoot, and recover Inter-Integrated Circuit (I2C) communications on the DFRobot FireBeetle 2 ESP32-C6 microcontroller. This suite encompasses two core testing modules:
 
     * 🔍 **Basic I2C Discovery (`i2c_scanner.cpp`)**: Systematically pings all valid 7-bit addresses (0x01 to 0x7F) over designated hardware pins (GPIO 19/20) to rapidly identify and verify connected peripheral nodes, such as the ENS160 gas sensor and BME280 environmental module.
