@@ -1,9 +1,3 @@
-# 🌬️ Air Quality & Environmental Control Wiki
-
-Welcome to the Air Quality & Environmental Control learning module. This wiki documents the stepwise progression of building a complete, responsive environmental monitoring system.
-
-## 📁 Module 01: Air Quality Warning (`/01_air_quality_warning/`)
-
 This module establishes our baseline sensor telemetry and gradually introduces advanced embedded concepts to make the node production-ready.
 
 ### 📄 Exercise 1.1: Baseline Telemetry (`main.cpp`)
@@ -55,8 +49,3 @@ This module establishes our baseline sensor telemetry and gradually introduces a
 * **Exercise 4.1:** Local Web Server & REST API (`api_server.cpp`)
 * **Exercise 4.2:** Prometheus Metrics Exporter (`prometheus_metrics.cpp`)
 
----
-
-This structure gives students a very clear "zero to hero" progression within the `01_air_quality_warning` directory before they even touch the relays or purifiers.
-
-Which of these advanced exercises (Interrupts, MQTT, or Deep Sleep) would you like to draft the C++ source code for next?
