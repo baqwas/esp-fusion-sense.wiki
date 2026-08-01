@@ -6,7 +6,7 @@ This module establishes our baseline sensor telemetry and gradually introduces a
 * **Description:** The foundational code that reads raw temperature, humidity, eCO2, and TVOC data, using the BME280 to compensate the ENS160 readings.
 * **Output:** Prints qualitative AQI metrics (🟢 to 🔴) directly to the serial monitor.
 
-### 📄 Exercise 1.2: Hardware Interrupts & Thresholds (`interrupt_warnings.cpp`)
+### 📄 Exercise 1.2: [Hardware Interrupts & Thresholds](https://github.com/baqwas/esp-fusion-sense/wiki/interrupts_&_thresholds) (`interrupt_warnings.cpp`)
 
 * **Concepts:** Interrupt Service Routines (ISRs), GPIO hardware interrupts, threshold triggers.
 * **Description:** Instead of constantly polling and wasting CPU cycles, this exercise teaches students how to configure the ENS160 to trigger a hardware interrupt on the ESP32-C6 only when the air quality crosses into a dangerous threshold (e.g., AQI 4 or 5).
