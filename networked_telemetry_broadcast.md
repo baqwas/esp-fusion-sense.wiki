@@ -6,8 +6,8 @@ This exercise also introduces a resilient Wi-Fi connection handler that prevents
 
 To deploy this code, ensure your physical breadboard or PCB matches the following pinout.
 
-* **Microcontroller**: DFRobot FireBeetle 2 ESP32-C6
-* **Sensors**: Fermion ENS160 (Air Quality) and BME280 (Meteorological)
+* **Microcontroller**: [DFRobot FireBeetle 2 ESP32-C6](https://www.dfrobot.com/product-2771.html)
+* **Sensors**: Fermion [ENS160](https://dfimg.dfrobot.com/wiki/20177/SEN0537_fermion-ens160-air-quality-sensor_datasheet_1.0.pdf) (Air Quality) and [BME280](https://www.dfrobot.com/product-1606.html) (Meteorological)
 * **I2C Mapping**:
     * SDA ➔ GPIO 19
     * SCL ➔ GPIO 20
