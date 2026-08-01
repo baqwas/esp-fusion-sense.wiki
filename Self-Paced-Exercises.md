@@ -61,7 +61,7 @@ Key Highlights
 
 #### Dynamic Air Purifier
 
-#### Air Quality Warning
+#### 🌬️ [Air Quality Warning](air_quality_warning)
 
 #### Dashboard/Metrics
 
