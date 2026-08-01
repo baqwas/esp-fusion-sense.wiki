@@ -11,7 +11,7 @@ This module establishes our baseline sensor telemetry and gradually introduces a
 * **Concepts:** Interrupt Service Routines (ISRs), GPIO hardware interrupts, threshold triggers.
 * **Description:** Instead of constantly polling and wasting CPU cycles, this exercise teaches students how to configure the ENS160 to trigger a hardware interrupt on the ESP32-C6 only when the air quality crosses into a dangerous threshold (e.g., AQI 4 or 5).
 
-### 📄 Exercise 1.3: Networked Telemetry Broadcast (`mqtt_telemetry.cpp`)
+### 📄 Exercise 1.3: [Networked Telemetry Broadcast](networked_telemetry_broadcast) (`mqtt_telemetry.cpp`)
 
 * **Concepts:** Wi-Fi provisioning, Publish/Subscribe architecture, payload serialization.
 * **Description:** A remote sensor is only useful if it can communicate. This exercise upgrades the node to format its AQI warnings and broadcast them to a Mosquitto MQTT broker, allowing external systems to monitor the environmental state asynchronously.
