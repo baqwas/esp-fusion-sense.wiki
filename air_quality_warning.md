@@ -16,7 +16,7 @@ This module establishes our baseline sensor telemetry and gradually introduces a
 * **Concepts:** Wi-Fi provisioning, Publish/Subscribe architecture, payload serialization.
 * **Description:** A remote sensor is only useful if it can communicate. This exercise upgrades the node to format its AQI warnings and broadcast them to a Mosquitto MQTT broker, allowing external systems to monitor the environmental state asynchronously.
 
-### 📄 Exercise 1.4: Low-Power Deep Sleep (`sleep_optimizations.cpp`)
+### 📄 Exercise 1.4: [Low-Power Deep Sleep](sleep_optimizations) (`sleep_optimizations.cpp`)
 
 * **Concepts:** ESP32 sleep states, RTC memory, wake stubs.
 * **Description:** For battery-operated deployments, this exercise demonstrates how to put the microcontroller into deep sleep, waking up periodically to take a compensated reading, and only keeping the Wi-Fi radio on long enough to transmit critical warnings.
