@@ -23,17 +23,12 @@ You should review the following core mechanics within the code and experiment wi
 
 1. Robust Wi-Fi Provisioning & Session Teardown
 ESP32 boards can occasionally encounter handshake timeouts during initial access point association. Rather than hanging indefinitely, this version implements a bounded retry count followed by a complete session teardown (`WiFi.disconnect(true, true)`) to reset the stack cleanly before re-attempting connection.
-
 * **Customization**: You can modify the retry threshold (`retries < 20`) or the retry delay inside `setup_wifi()` to accommodate slower access points.
-
 2. Authenticated MQTT Client Integration
 The system connects to your SOHO broker dynamically using authentication parameters securely pulled from `secrets.h` (`MQTT_HOST`, `MQTT_PORT`, `MQTT_USER`, and `MQTT_PASS`).
-
 * **Client Identification**: The connection routine leverages the `DEVICE_ID` compiler macro to register unique client IDs automatically, avoiding collision issues across multi-node fleets.
-
 3. JSON Payload Serialization
 When an Air Quality Index (AQI) threshold violation occurs, multiple environmental vectors are gathered and packed into a structured JSON string for network transmission.
-
 * **Customization**: You can expand the `snprintf` format string to include additional telemetry keys or adjust precision parameters for variables like temperature and pressure.
 
 ### 🚀 Compilation & Deployment
