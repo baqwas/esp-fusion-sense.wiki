@@ -11,6 +11,7 @@ To deploy this code, ensure your physical breadboard or PCB matches the followin
 * **I2C Mapping**:
     * SDA ➔ GPIO 19
     * SCL ➔ GPIO 20
+
 **N.B.**: Ensure your `secrets.h` file contains valid Wi-Fi credentials and MQTT broker parameters before flashing the device.
 
 ---
