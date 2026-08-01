@@ -1,12 +1,8 @@
-📄 Exercise 1.3: Networked Telemetry & Robust Wi-Fi Provisioning
-
-Overview
-
 The `mqtt_telemetry.cpp` module upgrades the interrupt-driven environmental monitoring node into a fully networked telemetry system. Instead of solely logging local warnings to the serial monitor, the DFRobot FireBeetle 2 ESP32-C6 packages threshold violations into a standard JSON payload and broadcasts them securely over Wi-Fi to a local Mosquitto MQTT broker.
 
 This exercise also introduces a resilient Wi-Fi connection handler that prevents the microcontroller from getting trapped in indefinite blocking loops during network fluctuations.
 
-🛠️ Hardware & Wiring Configuration
+### 🛠️ Hardware & Wiring Configuration
 
 To deploy this code, ensure your physical breadboard or PCB matches the following pinout.
 
@@ -28,8 +24,7 @@ To deploy this code, ensure your physical breadboard or PCB matches the followin
 * **N.B.**: Verify that the credentials and broker routing are properly defined in the local `secrets.h` configuration file before compiling.
 
 
-
-🧠 Key Concepts & Customization Points
+### 🧠 Key Concepts & Customization Points
 
 You should review the following core mechanics within the code and experiment with adjusting the parameters to suit different deployment requirements.
 
@@ -54,7 +49,7 @@ When an Air Quality Index (AQI) threshold violation occurs, multiple environment
 
 * **Customization**: You can expand the `snprintf` format string to include additional telemetry keys or adjust precision parameters for variables like temperature and pressure.
 
-🚀 Compilation & Deployment
+### 🚀 Compilation & Deployment
 Because this module utilizes a dedicated PlatformIO environment, you can compile and flash the firmware directly via the command line interface.
 
 To deploy the code and immediately open the serial monitor to view the network sequence, run the following command in your terminal:
