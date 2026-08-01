@@ -2,7 +2,7 @@
 
 Welcome to the centralized testing and hardware validation portal for your embedded microcontroller architecture. This landing page serves as the primary navigation hub designed to guide end users, developers, and QA engineers directly to individual hardware diagnostic modules, peripheral validation suites, and operational tutorials. By organizing diagnostic routines into structured, isolated environments, this portal allows rapid verification of system clocks, communication buses, and peripheral registers across target microcontrollers.
 
-## 📋 Available Test Modules
+## 📋 Test Modules
 
 * **[Blink Diagnostic Test](blink_test)**: A high-reliability embedded diagnostic suite that orchestrates synchronous GPIO state transitions and asynchronous telemetry streaming over the native USB-CDC UART interface to validate system clock stability, execution pacing, and physical bus integrity.
 
@@ -52,3 +52,25 @@ Key Highlights
 
 
     * 🩺 **Advanced Diagnostics & Recovery (`i2c_advanced_diag.cpp`)**: Executes pre-initialization 9-clock bus recovery protocols to clear stuck data lines, performs multi-frequency sweeps across 10kHz to 400kHz tiers to isolate parasitic breadboard capacitance, and explicitly validates hardware register signatures (such as the BME280 chip ID `0x60`) to ensure reliable, high-speed bus stability.
+
+## 📋 Demonstrations
+
+### Air Quality
+
+#### HVAC Relay
+
+#### Dynamic Air Purifier
+
+#### Air Quality Warning
+
+#### Dashboard/Metrics
+
+### Occupancy Monitor
+
+#### Smart Lighting
+
+#### Security Alarm
+
+#### Occupancy Standby
+
+#### Resident Rest Monitor
