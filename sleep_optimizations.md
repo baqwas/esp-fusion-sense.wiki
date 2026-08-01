@@ -9,11 +9,9 @@ To deploy this code, ensure your physical breadboard or PCB matches the followin
 * **Microcontroller**: DFRobot FireBeetle 2 ESP32-C6
 * **Sensors**: Fermion ENS160 (Air Quality) and BME280 (Meteorological)
 * **I2C Mapping**:
-* SDA ➔ GPIO 19
-* SCL ➔ GPIO 20
-
-
-* **Note for Students**: Ensure your `secrets.h` file contains valid Wi-Fi credentials and MQTT broker parameters before flashing the device.
+    * SDA ➔ GPIO 19
+    * SCL ➔ GPIO 20
+**N.B.**: Ensure your `secrets.h` file contains valid Wi-Fi credentials and MQTT broker parameters before flashing the device.
 
 ---
 
@@ -23,19 +21,13 @@ Students should review the following core mechanics within the code and experime
 
 1. **RTC Persistent Memory (`RTC_DATA_ATTR`)**
 Because standard RAM is wiped when the ESP32 enters deep sleep, `RTC_DATA_ATTR int bootCount = 0;` is used to store variables in the Real-Time Clock memory domain. This allows the node to track total wake cycles across reboots.
-* **Customization**: You can add additional state variables (such as consecutive error counts) to RTC memory.
-
-
+     * **Customization**: You can add additional state variables (such as consecutive error counts) to RTC memory.
 2. **Conditional Network Activation**
 To maximize battery efficiency, the code evaluates the Air Quality Index (AQI) *before* touching the Wi-Fi radio. If the air quality is nominal, the radio remains off entirely.
-* **Customization**: The threshold is currently set to `aqi >= 4`. You can adjust this condition to fit stricter monitoring environments.
-
-
+     * **Customization**: The threshold is currently set to `aqi >= 4`. You can adjust this condition to fit stricter monitoring environments.
 3. **Configurable Sleep Intervals**
 The deep sleep duration is defined using a macro multiplier:
-* **How to change it**: Locate `#define TIME_TO_SLEEP_SEC 60` and modify the value to change how frequently the node wakes up (e.g., `300` for a 5-minute sampling interval).
-
-
+     * **How to change it**: Locate `#define TIME_TO_SLEEP_SEC 60` and modify the value to change how frequently the node wakes up (e.g., `300` for a 5-minute sampling interval).
 
 ---
 
