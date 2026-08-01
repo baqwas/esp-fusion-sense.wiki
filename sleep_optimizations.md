@@ -1,12 +1,8 @@
-📄 Exercise 1.4: Low-Power Deep Sleep (`sleep_optimizations.cpp`)
-
-## Overview
-
 For battery-operated environmental deployments, keeping the microcontroller and Wi-Fi radio fully powered at all times drains power rapidly. This module demonstrates how to put the ESP32-C6 into deep sleep, waking up periodically to take compensated readings, and only activating the Wi-Fi radio long enough to transmit critical threshold warnings to your MQTT broker.
 
 ---
 
-## Hardware & Wiring Configuration
+### Hardware & Wiring Configuration
 
 To deploy this code, ensure your physical breadboard or PCB matches the following pinout:
 
@@ -21,7 +17,7 @@ To deploy this code, ensure your physical breadboard or PCB matches the followin
 
 ---
 
-## Key Concepts & Customization Points
+### Key Concepts & Customization Points
 
 Students should review the following core mechanics within the code and experiment with adjusting parameters for field deployments:
 
@@ -43,7 +39,7 @@ The deep sleep duration is defined using a macro multiplier:
 
 ---
 
-## Compilation & Deployment
+### Compilation & Deployment
 
 To compile and flash the firmware using the dedicated PlatformIO environment, run the following command in your terminal:
 
