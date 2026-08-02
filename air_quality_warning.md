@@ -1,3 +1,4 @@
+## 📁 Module 01: Air Quality Warning (`/01_air_quality_warning/`)
 This module establishes our baseline sensor telemetry and gradually introduces advanced embedded concepts to make the node production-ready.
 
 ### 📄 Exercise 1.1: Baseline Telemetry (`main.cpp`)
@@ -9,7 +10,7 @@ This module establishes our baseline sensor telemetry and gradually introduces a
 ### 📄 Exercise 1.2: [Hardware Interrupts & Thresholds](https://github.com/baqwas/esp-fusion-sense/wiki/interrupts_&_thresholds) (`interrupt_warnings.cpp`)
 
 * **Concepts:** Interrupt Service Routines (ISRs), GPIO hardware interrupts, threshold triggers.
-* **Description:** Instead of constantly polling and wasting CPU cycles, this exercise teaches students how to configure the ENS160 to trigger a hardware interrupt on the ESP32-C6 only when the air quality crosses into a dangerous threshold (e.g., AQI 4 or 5).
+* **Description:** Instead of constantly polling and wasting CPU cycles, this exercise teaches students how to configure the ENS160 to trigger a hardware interrupt on the ESP32-C6 only when the air quality crosses into a dangerous threshold (_e.g._, AQI 4 or 5).
 
 ### 📄 Exercise 1.3: [Networked Telemetry Broadcast](networked_telemetry_broadcast) (`mqtt_telemetry.cpp`)
 
