@@ -3,7 +3,7 @@
 Directly toggling relays based on raw sensor thresholds can cause rapid oscillation (chattering) when ambient conditions hover right around setpoints. This exercise implements a non-blocking Finite State Machine (FSM) combined with mandatory anti-short-cycle lockout timers to protect expensive HVAC compressor motors from electrical and mechanical damage.
 ### Hardware & Wiring Configuration
 * **Microcontroller**: DFRobot FireBeetle 2 ESP32-C6
-* **Actuation Pin**: Relay trigger connected to GPIO 4
+* **Actuation Pin**: Relay trigger connected to `GPIO 4`
 
 ### Key Concepts & Customization Points
 * **Finite State Machine (FSM)**: The code transitions cleanly between `STATE_IDLE`, `STATE_CALL_FOR_COOLING`, and `STATE_LOCKOUT_DELAY`.
