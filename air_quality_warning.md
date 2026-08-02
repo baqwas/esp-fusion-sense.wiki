@@ -28,7 +28,7 @@
 
 *Expanding beyond monitoring into physical actuation.*
 
-### 📄 Exercise 2.1: Basic GPIO Relay Switching (`relay_test.cpp`)
+### 📄 Exercise 2.1: [Basic GPIO Relay Switching](relay_test) (`relay_test.cpp`)
 * **Concepts**: Digital output configuration, GPIO relay actuation, active-high vs. active-low signal evaluation.
 * **Description**: Demonstrates foundational physical actuation by toggling an electromechanical relay connected to an ESP32-C6 output pin, establishing baseline control for compressors or circulation fans.
 
