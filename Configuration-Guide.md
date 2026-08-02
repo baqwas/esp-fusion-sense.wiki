@@ -37,9 +37,9 @@ The system utilizes an I2C bus architecture combined with dedicated digital line
 ### 🍃 Fermion ENS160 (Air Quality Sensor)
 * **`VCC`:** 3.3V / Regulated Rail
 * **`GND`:** System Ground
-* **SDA:** GPIO `19`
-* **SCL:** GPIO `20`
-* **I2C Address Select:** Default `0x53`
+* **`SDA`:** GPIO `19`
+* **`SCL`:** GPIO `20`
+* **`I2C` Address Select:** Default `0x53`
 
 ### 👁️ Fermion C4002 mmWave Presence Sensor
 * **`VCC`**: Pololu Regulated 5V Rail (isolated for reliable UART stability)
