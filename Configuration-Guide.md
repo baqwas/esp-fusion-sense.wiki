@@ -44,7 +44,11 @@ The system utilizes an I2C bus architecture combined with dedicated digital line
 * **SCL:** GPIO `20`
 * **I2C Address Select:** Default `0x53`
 
-*(Note: The C4002 mmWave radar presence sensor interfaces via its designated communication protocol lines per hardware specification layout.)*
+👁️ Fermion C4002 mmWave Presence Sensor
+* **`VCC`**: Pololu Regulated 5V Rail (isolated for reliable UART stability)
+* **`GND`**: System Ground
+* **`TX`** (Sensor Transmit): Connected to Microcontroller RX (GPIO `16` or board-specific hardware UART RX)
+* **`RX`** (Sensor Receive): Connected to Microcontroller TX (GPIO `17` or board-specific hardware UART TX)
 
 ---
 
