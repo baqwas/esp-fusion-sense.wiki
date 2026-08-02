@@ -1,8 +1,7 @@
 ## 📁 Module 01: Air Quality Warning (`/01_air_quality_warning/`)
-This module establishes our baseline sensor telemetry and gradually introduces advanced embedded concepts to make the node production-ready.
+*Establish baseline sensor telemetry and introduce embedded concepts for move to production.*
 
 ### 📄 Exercise 1.1: Baseline Telemetry (`main.cpp`)
-*Basic data acquisition and syndication.*
 
 * **Concepts:** I2C bus initialization, sensor instantiation, basic polling loops.
 * **Description:** The foundational code that reads raw temperature, humidity, eCO2, and TVOC data, using the BME280 to compensate the ENS160 readings.
