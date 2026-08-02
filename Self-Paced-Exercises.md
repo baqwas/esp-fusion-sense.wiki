@@ -55,22 +55,22 @@ Key Highlights
 
 ## 📋 Demonstrations
 
-### Air Quality
+### 🍃 Air Quality
 
-#### [HVAC Relay](hvac_relay)
+#### ⚡ [HVAC Relay](hvac_relay)
 
-#### [Dynamic Air Purifier](dynamic_air_purifier)
+#### 💨 [Dynamic Air Purifier](dynamic_air_purifier)
 
 #### 🌬️ [Air Quality Warning](air_quality_warning)
 
-#### [Dashboard/Metrics](dashboard_metrics)
+#### 📈 [Dashboard/Metrics](dashboard_metrics)
 
-### Occupancy Monitor
+### 👤 Occupancy Monitor
 
-#### Smart Lighting
+#### 💡 Smart Lighting
 
-#### Security Alarm
+#### 🛡️ Security Alarm
 
-#### Occupancy Standby
+#### ⏸️ Occupancy Standby
 
-#### Resident Rest Monitor
+#### 🛏️ Resident Rest Monitor
