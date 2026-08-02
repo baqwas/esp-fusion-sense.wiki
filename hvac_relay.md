@@ -5,7 +5,7 @@
 * **Concepts**: Digital output configuration, GPIO relay actuation, active-high vs. active-low signal evaluation.
 * **Description**: Demonstrates foundational physical actuation by toggling an electromechanical relay connected to an ESP32-C6 output pin, establishing baseline control for compressors or circulation fans.
 
-### 📄 Exercise 2.2: State Machine Debouncing (hvac_controller.cpp)
+### 📄 Exercise 2.2: [State Machine Debouncing](hvac_controller) (hvac_controller.cpp)
 * **Concepts**: Non-blocking Finite State Machines (FSM), hysteresis, anti-short-cycle lockout timers.
 * **Description**: Implements a robust state machine to govern HVAC compressor staging, preventing equipment chattering and enforcing mandatory minimum off-time intervals to protect compressor motors.
 
