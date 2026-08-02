@@ -25,26 +25,23 @@ The VIN from the FireBeetle was not stable enough to work reliably for UART task
 The system utilizes an I2C bus architecture combined with dedicated digital lines for sensor communication. Below are the pin connections linking the microcontroller to the two key Fermion sensors:
 
 ### 🗂️ I2C Bus (Shared Line)
-
-* **SDA (Data):** Connected to Microcontroller GPIO `19`
-* **SCL (Clock):** Connected to Microcontroller GPIO `20`
+* **`SDA` (Data):** Connected to Microcontroller GPIO `19`
+* **`SCL` (Clock):** Connected to Microcontroller GPIO `20`
 
 ### 🌡️ Fermion BME280 (Environmental Sensor)
-
-* **VCC:** 3.3V / Regulated Rail
-* **GND:** System Ground
-* **SDA:** GPIO `19`
-* **SCL:** GPIO `20`
+* **`VCC`:** 3.3V / Regulated Rail
+* **`GND`:** System Ground
+* **`SDA`:** GPIO `19`
+* **`SCL`:** GPIO `20`
 
 ### 🍃 Fermion ENS160 (Air Quality Sensor)
-
-* **VCC:** 3.3V / Regulated Rail
-* **GND:** System Ground
+* **`VCC`:** 3.3V / Regulated Rail
+* **`GND`:** System Ground
 * **SDA:** GPIO `19`
 * **SCL:** GPIO `20`
 * **I2C Address Select:** Default `0x53`
 
-👁️ Fermion C4002 mmWave Presence Sensor
+### 👁️ Fermion C4002 mmWave Presence Sensor
 * **`VCC`**: Pololu Regulated 5V Rail (isolated for reliable UART stability)
 * **`GND`**: System Ground
 * **`TX`** (Sensor Transmit): Connected to Microcontroller RX (GPIO `16` or board-specific hardware UART RX)
@@ -55,7 +52,6 @@ The system utilizes an I2C bus architecture combined with dedicated digital line
 ## 🔮 4. Future Expansion & Considerations
 
 To scale the capabilities of the **esp-fusion-sense** platform beyond telemetry and monitoring, the following expansions are reserved for future architectural consideration:
-
 * **Relay Interlocks:** Integrating opto-isolated relay modules driven by GPIO pins to dynamically trigger air purifiers, ventilation fans, or HVAC relays based on real-time eCO2, TVOC, or AQI thresholds.
 * **Sensor Bus Expansion:** Adding secondary I2C multiplexers to accommodate extended chains of environmental or particulate matter (PM2.5) sensors across larger SOHO deployment zones.
 * **Actuator Feedback Loops:** Implementing local feedback mechanisms where C4002 spatial presence triggers automated light dimming or localized air quality management sequences.
