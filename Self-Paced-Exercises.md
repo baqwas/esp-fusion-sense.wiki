@@ -63,7 +63,7 @@ Key Highlights
 
 #### 🌬️ [Air Quality Warning](air_quality_warning)
 
-#### Dashboard/Metrics
+#### [Dashboard/Metrics](dashboard_metrics)
 
 ### Occupancy Monitor
 
