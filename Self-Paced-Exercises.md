@@ -25,7 +25,7 @@ Welcome to the centralized testing and hardware validation portal for your embed
 * **[Low-Power Deep Sleep & Wake-Up Reliability](low‐power‐deep‐sleep)**: This test suite provides operational guidelines and code for validating low-power deep sleep states, RTC slow memory retention, and multi-source wake triggers. Key Highlights
     * **⚡ Deterministic Power Transitions**: Validates clean entry and exit from deep sleep states while maintaining precise standby configurations and low current draw.
 
-    * **💾 RTC Memory Persistence**: Utilizes persistent attributes (RTC_DATA_ATTR) to preserve boot counts, timestamps, and payload variables across multiple wake cycles without data loss.
+    * **💾 RTC Memory Persistence**: Utilizes persistent attributes (`RTC_DATA_ATTR`) to preserve boot counts, timestamps, and payload variables across multiple wake cycles without data loss.
 
     * **🔄 Multi-Source Wake Management**: Tests concurrent wake triggers—including RTC timer expiration and external RTC GPIO interrupts—to prevent system hangs and missed events.  
 
