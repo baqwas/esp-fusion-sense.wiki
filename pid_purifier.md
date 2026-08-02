@@ -1,4 +1,4 @@
-## 📄 Exercise 3.2: Proportional-Integral (PI) Control Loop (pid_purifier.cpp)
+## 📄 Exercise 3.2: Proportional-Integral (PI) Control Loop
 This module implements a closed-loop Proportional-Integral (PI) feedback system. By reading real-time volatile organic compound (TVOC) metrics from the ENS160 sensor, the microcontroller calculates an error offset against a target setpoint and dynamically computes the precise PWM duty cycle required to scrub the air efficiently.
 ### Hardware & Wiring Configuration
 * **Microcontroller**: DFRobot FireBeetle 2 ESP32-C6
