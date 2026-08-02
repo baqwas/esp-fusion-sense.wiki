@@ -59,7 +59,7 @@ Key Highlights
 
 #### [HVAC Relay](hvac_relay)
 
-#### Dynamic Air Purifier
+#### [Dynamic Air Purifier](dynamic_air_purifier)
 
 #### 🌬️ [Air Quality Warning](air_quality_warning)
 
