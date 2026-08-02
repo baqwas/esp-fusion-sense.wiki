@@ -2,6 +2,7 @@
 This module establishes our baseline sensor telemetry and gradually introduces advanced embedded concepts to make the node production-ready.
 
 ### 📄 Exercise 1.1: Baseline Telemetry (`main.cpp`)
+*Basic data acquisition and syndication.*
 
 * **Concepts:** I2C bus initialization, sensor instantiation, basic polling loops.
 * **Description:** The foundational code that reads raw temperature, humidity, eCO2, and TVOC data, using the BME280 to compensate the ENS160 readings.
@@ -27,9 +28,6 @@ This module establishes our baseline sensor telemetry and gradually introduces a
 ## 📁 Module 02: HVAC Relay Control (`/02_hvac_relay/`)
 
 *Expanding beyond monitoring into physical actuation.*
-
-* **Exercise 2.2:** State Machine Debouncing (`hvac_controller.cpp`)
-* **Exercise 2.3:** Failsafes and Watchdog Timers (`failsafe_relay.cpp`)
 
 ### 📄 Exercise 2.1: Basic GPIO Relay Switching (`relay_test.cpp`)
 * **Concepts**: Digital output configuration, GPIO relay actuation, active-high vs. active-low signal evaluation.
