@@ -14,7 +14,7 @@ To deploy this code, ensure your physical setup matches the following wiring sch
 ### Key Concepts & Customization Points
 
 * **Digital Output States**: The pin is configured via pinMode(`HVAC_RELAY_PIN`, `OUTPUT`);. Driving the pin `HIGH` or `LOW` switches transistor gates on the relay module.
-* **Active-High vs. Active-LOW**: Most opto-isolated relay modules trigger when the input pin is pulled `LOW`. Adjust your initial states (digitalWrite) to match your hardware module specifications.
+* **Active-High vs. Active-LOW**: Most opto-isolated relay modules trigger when the input pin is pulled `LOW`. Adjust your initial states (`digitalWrite`) to match your hardware module specifications.
 
 ### Compilation & Deployment
 
