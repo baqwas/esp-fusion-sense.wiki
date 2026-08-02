@@ -9,7 +9,7 @@ This module implements a closed-loop Proportional-Integral (PI) feedback system.
     * **Fan PWM Control** ➔ `GPIO 3`
 
 ### Key Concepts & Customization Points
-* **PI Gain Coefficients**: The proportional gain (K~p~) and integral gain (K~i~) dictate how aggressively the fan responds to pollution fluctuations.
+* **PI Gain Coefficients**: The proportional gain (K<sub>p</sub>) and integral gain (K~i~) dictate how aggressively the fan responds to pollution fluctuations.
 * **Integral Anti-Windup**: Bounds the accumulated error term to prevent over-saturation during prolonged pollution spikes, ensuring stable recovery when air quality improves.
 * **How to change it**: Adjust `TARGET_TVOC`, K~p~, or K~i~ constants to tune the loop response characteristics.
 
