@@ -57,7 +57,7 @@ Key Highlights
 
 ### Air Quality
 
-#### HVAC Relay
+#### [HVAC Relay](hvac_relay)
 
 #### Dynamic Air Purifier
 
