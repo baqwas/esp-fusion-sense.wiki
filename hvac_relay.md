@@ -9,7 +9,7 @@
 * **Concepts**: Non-blocking Finite State Machines (FSM), hysteresis, anti-short-cycle lockout timers.
 * **Description**: Implements a robust state machine to govern HVAC compressor staging, preventing equipment chattering and enforcing mandatory minimum off-time intervals to protect compressor motors.
 
-### 📄 Exercise 2.3: Failsafes and Watchdog Timers (failsafe_relay.cpp)
+### 📄 Exercise 2.3: [Failsafes and Watchdog Timers](failsafe_relay) (failsafe_relay.cpp)
 * **Concepts**: Task Watchdog Timers (TWDT), network heartbeat supervisors, safe default states.
 * **Description**: Integrates hardware watchdog timers and network communication failsafes to automatically disengage relay contacts if application threads freeze or remote supervision drops.
 
