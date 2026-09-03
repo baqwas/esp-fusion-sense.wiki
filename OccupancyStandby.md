@@ -1,6 +1,3 @@
-### ⚡ Case Study 3: Occupancy Standby Wiki Page (`Occupancy-Standby.md`)
-
-```markdown
 # ⚡ Case Study 3: Occupancy Standby (C4002 mmWave Radar)
 
 Welcome to the **Occupancy Standby** documentation for the **esp-fusion-sense** platform.
@@ -16,5 +13,6 @@ Welcome to the **Occupancy Standby** documentation for the **esp-fusion-sense** 
 Run the power state transition verification:
 ```bash
 pio test -e test_occupancy_standby
+```
 
 ✅ Pass Criteria: Successful wake from light sleep mode within 15ms of radar target acquisition.
