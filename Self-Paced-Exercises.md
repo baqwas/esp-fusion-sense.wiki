@@ -69,8 +69,8 @@ Key Highlights
 
 #### 💡 [Smart Lighting](SmartLighting)
 
-#### 🛡️ Security Alarm
+#### 🛡️ [Security Alarm](SecurityAlarm)
 
-#### ⏸️ Occupancy Standby
+#### ⏸️ [Occupancy Standby](OccupancyStandby)
 
-#### 🛏️ Resident Rest Monitor
+#### 🛏️ [Resident Rest Monitor](ResidentRestMonitor)
