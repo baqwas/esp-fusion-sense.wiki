@@ -16,3 +16,5 @@ Welcome to the **Security Alarm** documentation for the **esp-fusion-sense** pla
 Execute the security failsafe verification suite:
 ```bash
 pio test -e test_security_alarm
+
+✅ Pass Criteria: MQTT panic payload dispatch latency under 50ms upon trigger event.
