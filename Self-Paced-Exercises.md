@@ -67,7 +67,7 @@ Key Highlights
 
 ### 👤 Occupancy Monitor
 
-#### 💡 Smart Lighting
+#### 💡 [Smart Lighting](SmartLighting)
 
 #### 🛡️ Security Alarm
 
